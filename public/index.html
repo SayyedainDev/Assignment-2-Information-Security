@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web-Based Text Encryption Tool</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Text Encryption Tool</h1>
+
+        <div class="form-group">
+            <label for="inputText">Enter Text:</label>
+            <textarea id="inputText" placeholder="Type plain text or ciphertext here..."></textarea>
+        </div>
+
+        <div class="form-group">
+            <label for="algorithm">Algorithm:</label>
+            <select id="algorithm">
+                <option value="aes">AES</option>
+                <option value="caesar">Caesar Cipher</option>
+                <option value="base64">Base64 Encoding</option>
+                <option value="sha256">SHA-256 (Hash Only)</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="key">Secret Key / Caesar Shift (Optional):</label>
+            <input type="text" id="key" placeholder="Enter optional key or shift number">
+        </div>
+
+        <div class="actions">
+            <button id="encryptBtn" class="primary-btn">Encrypt</button>
+            <button id="decryptBtn" class="secondary-btn">Decrypt</button>
+            <button id="hashBtn" class="tertiary-btn">Hash (SHA-256)</button>
+        </div>
+
+        <div class="form-group output-group">
+            <label for="outputText">Resulting Ciphertext / Plaintext:</label>
+            <textarea id="outputText" readonly placeholder="Result will appear here..."></textarea>
+            <button id="copyBtn" class="copy-btn">Copy to Clipboard</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
